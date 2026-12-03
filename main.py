@@ -44,7 +44,8 @@ def call_llm(messages):
     elapsed = time.perf_counter() - start
     usage = response.usage
     print(f"  tokens in/out: {usage.input_tokens}/{usage.output_tokens}, time: {elapsed:.2f}s")
-    return response.content[0].text
+    # The response is a list of typed blocks (e.g. thinking, text) - keep only the text
+    return "".join(block.text for block in response.content if block.type == "text")
 
 
 def validate(raw):
