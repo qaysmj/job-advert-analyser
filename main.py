@@ -117,6 +117,6 @@ if __name__ == "__main__":
         print(f"Error: no valid response after {MAX_ATTEMPTS} attempts. Check the advert and try again.")
         sys.exit(1)
 
-    print(json.dumps(data, indent=2))
+    print(json.dumps(data, indent=2, ensure_ascii=False))
     save_to_csv(data, sys.argv[1])
     print(f"Saved to {CSV_FILE}")
