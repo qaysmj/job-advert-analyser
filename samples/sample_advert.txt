@@ -1,0 +1,36 @@
+Graduate Data Engineer
+Fernbridge Logistics Ltd (fictional company - sample advert for testing)
+Location: Manchester (hybrid, 3 days in office)
+Salary: £32,000 - £36,000 per year, plus 25 days holiday
+
+About us
+Fernbridge Logistics runs a network of regional warehouses and delivery hubs across the North of England. Our data team builds the pipelines and reporting that help us plan routes, track stock and forecast demand.
+
+The role
+As a Graduate Data Engineer, you'll join a small team of five engineers and help build and maintain the data pipelines that move data from our warehouse systems into our cloud data platform.
+
+What you'll do
+- Build and maintain batch data pipelines using Python and SQL
+- Load data into our Azure-based data warehouse and help model it for reporting
+- Write data quality checks and fix pipeline failures
+- Work with analysts to understand what data they need and why
+- Document pipelines so the rest of the team can support them
+
+What we're looking for
+- A degree in Computer Science, Maths, Engineering or a related subject
+- Good working knowledge of SQL and Python
+- Understanding of relational databases and data modelling basics
+- Familiarity with Git
+- Clear communication and a willingness to ask questions
+- At least 3 years of commercial data engineering experience
+
+Nice to have
+- Experience with Azure Data Factory or Airflow
+- Exposure to Docker
+- Any personal or university projects involving data pipelines
+
+Please note
+This role includes a weekend on-call rota (roughly one weekend in four). On-call is part of the role and is not paid separately.
+
+How to apply
+Send your CV and a short cover letter explaining a data project you're proud of.
